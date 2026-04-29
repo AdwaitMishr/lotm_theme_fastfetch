@@ -64,16 +64,16 @@ Install **fastfetch** on your system first:
 
 #### Linux / macOS
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/blasphemy-fastfetch.git
-cd blasphemy-fastfetch
+git clone https://github.com/AdwaitMishr/lotm_theme_fastfetch.git
+cd lotm_theme_fastfetch
 chmod +x install.sh
 ./install.sh
 ```
 
 #### Windows (Git Bash / MSYS2)
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/blasphemy-fastfetch.git
-cd blasphemy-fastfetch
+git clone https://github.com/AdwaitMishr/lotm_theme_fastfetch.git
+cd lotm_theme_fastfetch
 bash install.sh
 ```
 
@@ -134,7 +134,7 @@ fastfetch --config ~/.config/fastfetch/pathways/Moon.jsonc
 ## 📁 Project Structure
 
 ```
-blasphemy-fastfetch/
+lotm_theme_fastfetch/
 ├── config.jsonc          # Default fastfetch config
 ├── install.sh            # Cross-platform installer
 ├── pathways/             # 20 pathway-themed configs
