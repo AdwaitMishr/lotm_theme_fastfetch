@@ -1,0 +1,33 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": null,
+    "display": {
+        "separator": ""
+    },
+    "modules": [
+        { "type": "custom", "format": "\u001b[38;5;249m    ╔══════════════════════════════════════════════╗\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m            \u001b[38;5;15m†\u001b[0m   \u001b[38;5;252mBLASPHEMY  CARD\u001b[0m   \u001b[38;5;15m†\u001b[0m           \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m        \u001b[38;5;244m◬\u001b[0m    \u001b[38;5;15mWheel of Fortune Pathway\u001b[0m    \u001b[38;5;244m◬\u001b[0m    \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m  \u001b[38;5;15m✦\u001b[0m  \u001b[38;5;252mLOW SEQUENCE\u001b[0m                             \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[38;5;244m⟨ IX ⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;255mMonster\u001b[0m                         \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[38;5;244m⟨VIII⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;255mRobot\u001b[0m                           \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m  \u001b[38;5;15m✧\u001b[0m  \u001b[38;5;252mMID SEQUENCE\u001b[0m                             \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[38;5;244m⟨VII ⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;255mLucky One\u001b[0m                       \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[38;5;244m⟨ VI ⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;255mCalamity Priest\u001b[0m                 \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[38;5;244m⟨  V ⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;255mWinner\u001b[0m                          \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m  \u001b[38;5;15m❖\u001b[0m  \u001b[38;5;252mHIGH SEQUENCE\u001b[0m  \u001b[38;5;242m·\u001b[0m  \u001b[38;5;252mSaint\u001b[0m                  \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[38;5;244m⟨ IV ⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;255mMisfortune Mage\u001b[0m                 \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[38;5;244m⟨III ⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;255mChaoswalker\u001b[0m                     \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m  \u001b[38;5;15m◈\u001b[0m  \u001b[38;5;252mHIGH SEQUENCE\u001b[0m  \u001b[38;5;242m·\u001b[0m  \u001b[38;5;252mAngel\u001b[0m                  \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[38;5;244m⟨ II ⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;255mSoothsayer\u001b[0m                      \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[38;5;244m⟨  I ⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;255mSnake of Mercury\u001b[0m                \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m  \u001b[5;38;5;15m‡\u001b[0m  \u001b[38;5;252mT R U E   G O D\u001b[0m                          \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ║\u001b[0m   \u001b[5;38;5;15m⟨  Ω ⟩\u001b[0m  \u001b[38;5;242m─\u001b[0m  \u001b[3;38;5;15mWheel of Fortune\u001b[0m                \u001b[38;5;249m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;249m    ╚══════════════════════════════════════════════╝\u001b[0m" }
+    ]
+}

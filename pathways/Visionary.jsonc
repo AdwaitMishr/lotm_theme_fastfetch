@@ -1,0 +1,33 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": null,
+    "display": {
+        "separator": ""
+    },
+    "modules": [
+        { "type": "custom", "format": "\u001b[38;5;251m    ╔══════════════════════════════════════════════╗\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m            \u001b[38;5;15m†\u001b[0m   \u001b[38;5;253mBLASPHEMY  CARD\u001b[0m   \u001b[38;5;15m†\u001b[0m           \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m           \u001b[38;5;247m◬\u001b[0m  \u001b[38;5;15mVisionary Pathway\u001b[0m   \u001b[38;5;247m◬\u001b[0m           \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m  \u001b[38;5;15m✦\u001b[0m  \u001b[38;5;247mLOW SEQUENCE\u001b[0m                             \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[38;5;247m⟨ IX ⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;231mSpectator\u001b[0m                       \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[38;5;247m⟨VIII⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;231mTelepathist\u001b[0m                     \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m  \u001b[38;5;15m✧\u001b[0m  \u001b[38;5;247mMID SEQUENCE\u001b[0m                             \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[38;5;247m⟨VII ⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;231mPsychiatrist\u001b[0m                    \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[38;5;247m⟨ VI ⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;231mHypnotist\u001b[0m                       \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[38;5;247m⟨  V ⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;231mDreamwalker\u001b[0m                     \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m  \u001b[38;5;15m❖\u001b[0m  \u001b[38;5;247mHIGH SEQUENCE\u001b[0m  \u001b[38;5;240m·\u001b[0m  \u001b[38;5;253mSaint\u001b[0m                  \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[38;5;247m⟨ IV ⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;231mManipulator\u001b[0m                     \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[38;5;247m⟨III ⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;231mDream Weaver\u001b[0m                    \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m  \u001b[38;5;15m◈\u001b[0m  \u001b[38;5;247mHIGH SEQUENCE\u001b[0m  \u001b[38;5;240m·\u001b[0m  \u001b[38;5;253mAngel\u001b[0m                  \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[38;5;247m⟨ II ⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;231mDiscerner\u001b[0m                       \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[38;5;247m⟨  I ⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;231mAuthor\u001b[0m                          \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m  \u001b[5;38;5;15m‡\u001b[0m  \u001b[38;5;253mT R U E   G O D\u001b[0m                          \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ║\u001b[0m   \u001b[5;38;5;15m⟨  Ω ⟩\u001b[0m  \u001b[38;5;240m─\u001b[0m  \u001b[3;38;5;15mVisionary\u001b[0m                       \u001b[38;5;251m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;251m    ╚══════════════════════════════════════════════╝\u001b[0m" }
+    ]
+}

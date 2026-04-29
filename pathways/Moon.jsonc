@@ -1,0 +1,33 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": null,
+    "display": {
+        "separator": ""
+    },
+    "modules": [
+        { "type": "custom", "format": "\u001b[38;5;88m    ╔══════════════════════════════════════════════╗\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m            \u001b[38;5;15m†\u001b[0m   \u001b[38;5;15mBLASPHEMY  CARD\u001b[0m   \u001b[38;5;15m†\u001b[0m           \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m           \u001b[38;5;160m◬\u001b[0m    \u001b[38;5;15mMoon Pathway\u001b[0m    \u001b[38;5;160m◬\u001b[0m             \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m  \u001b[38;5;15m✦\u001b[0m  \u001b[38;5;160mLOW SEQUENCE\u001b[0m                             \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[38;5;160m⟨ IX ⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mApothecary\u001b[0m                      \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[38;5;160m⟨VIII⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mBeast Tamer\u001b[0m                     \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m  \u001b[38;5;15m✧\u001b[0m  \u001b[38;5;160mMID SEQUENCE\u001b[0m                             \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[38;5;160m⟨VII ⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mVampire\u001b[0m                         \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[38;5;160m⟨ VI ⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mPotions Professor\u001b[0m               \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[38;5;160m⟨  V ⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mScarlet Scholar\u001b[0m                 \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m  \u001b[38;5;15m❖\u001b[0m  \u001b[38;5;160mHIGH SEQUENCE\u001b[0m  \u001b[38;5;52m·\u001b[0m  \u001b[38;5;15mSaint\u001b[0m                  \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[38;5;160m⟨ IV ⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mShaman King\u001b[0m                     \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[38;5;160m⟨III ⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mHigh Summoner\u001b[0m                   \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m  \u001b[38;5;15m◈\u001b[0m  \u001b[38;5;160mHIGH SEQUENCE\u001b[0m  \u001b[38;5;52m·\u001b[0m  \u001b[38;5;15mAngel\u001b[0m                  \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[38;5;160m⟨ II ⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mLife-Giver\u001b[0m                      \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[38;5;160m⟨  I ⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mBeauty Goddess\u001b[0m                  \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m  \u001b[5;38;5;15m‡\u001b[0m  \u001b[38;5;160mT R U E   G O D\u001b[0m                          \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ║\u001b[0m   \u001b[5;38;5;15m⟨  Ω ⟩\u001b[0m  \u001b[38;5;52m─\u001b[0m  \u001b[3;38;5;15mMoon\u001b[0m                            \u001b[38;5;88m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;88m    ╚══════════════════════════════════════════════╝\u001b[0m" }
+    ]
+}

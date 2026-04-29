@@ -1,0 +1,33 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": null,
+    "display": {
+        "separator": ""
+    },
+    "modules": [
+        { "type": "custom", "format": "\u001b[38;5;130m    ╔══════════════════════════════════════════════╗\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m            \u001b[38;5;223m†\u001b[0m   \u001b[38;5;223mBLASPHEMY  CARD\u001b[0m   \u001b[38;5;223m†\u001b[0m           \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m          \u001b[38;5;131m◬\u001b[0m   \u001b[38;5;214mTwilight Giant Pathway\u001b[0m\u001b[38;5;131m◬\u001b[0m         \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m  \u001b[38;5;214m✦\u001b[0m  \u001b[38;5;131mLOW SEQUENCE\u001b[0m                             \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[38;5;131m⟨ IX ⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;210mWarrior\u001b[0m                         \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[38;5;131m⟨VIII⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;210mPugilist\u001b[0m                        \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m  \u001b[38;5;214m✧\u001b[0m  \u001b[38;5;131mMID SEQUENCE\u001b[0m                             \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[38;5;131m⟨VII ⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;210mWeapon Master\u001b[0m                   \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[38;5;131m⟨ VI ⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;210mDawn Paladin\u001b[0m                    \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[38;5;131m⟨  V ⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;210mGuardian\u001b[0m                        \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m  \u001b[38;5;214m❖\u001b[0m  \u001b[38;5;131mHIGH SEQUENCE\u001b[0m  \u001b[38;5;94m·\u001b[0m  \u001b[38;5;223mSaint\u001b[0m                  \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[38;5;131m⟨ IV ⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;210mDemon Hunter\u001b[0m                    \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[38;5;131m⟨III ⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;210mSilver Knight\u001b[0m                   \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m  \u001b[38;5;214m◈\u001b[0m  \u001b[38;5;131mHIGH SEQUENCE\u001b[0m  \u001b[38;5;94m·\u001b[0m  \u001b[38;5;223mAngel\u001b[0m                  \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[38;5;131m⟨ II ⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;210mGlory\u001b[0m                           \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[38;5;131m⟨  I ⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;210mHand of God\u001b[0m                     \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ╠══════════════════════════════════════════════╣\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m  \u001b[5;38;5;214m‡\u001b[0m  \u001b[38;5;223mT R U E   G O D\u001b[0m                          \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ║\u001b[0m   \u001b[5;38;5;214m⟨  Ω ⟩\u001b[0m  \u001b[38;5;94m─\u001b[0m  \u001b[3;38;5;214mTwilight Giant\u001b[0m                  \u001b[38;5;130m║\u001b[0m" },
+        { "type": "custom", "format": "\u001b[38;5;130m    ╚══════════════════════════════════════════════╝\u001b[0m" }
+    ]
+}
